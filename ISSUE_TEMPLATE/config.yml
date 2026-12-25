@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🔒 安全漏洞私密报告
+    url: https://github.com/DimensionalRadio/DimensionalRadio/security/advisories/new
+    about: 发现安全漏洞请勿公开提 Issue，请通过私密渠道提交
+  - name: 🖼️ 壁纸投稿与 SDK
+    url: https://github.com/DimensionalRadio/Dimensional-Radio-wallpaper/issues
+    about: 在线动态壁纸、网页壁纸投稿或 SDK 咨询
+  - name: 🧩 插件生态与 SDK
+    url: https://github.com/DimensionalRadio/DimensionalRadio-Plugins/issues
+    about: 插件反馈、开发讨论与清单登记
+  - name: 🎨 外观主题与样式包
+    url: https://github.com/DimensionalRadio/DimensionalRadio-Themes/issues
+    about: 样式包投稿与主题制作交流
